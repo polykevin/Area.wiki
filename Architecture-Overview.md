@@ -16,7 +16,7 @@ flowchart LR
 
     API --> ENG[Automation Engine]
     ENG --> DB
-
+```
 AREA lifecycle (Action → Reaction)
 
 sequenceDiagram
