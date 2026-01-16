@@ -1,6 +1,5 @@
 ---
 
-```md
 # API Reference
 
 ## Auth
