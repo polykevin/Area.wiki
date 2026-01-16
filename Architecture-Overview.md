@@ -12,7 +12,7 @@ flowchart LR
   API --> SR[Service Registry]
   SR --> INT[Integrations]
   INT --> EXT[External APIs]
-
+```
 Runtime: Action → Reaction
 
 sequenceDiagram
