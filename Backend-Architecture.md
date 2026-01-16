@@ -19,7 +19,7 @@ flowchart TD
   Integration --> Registry[ServiceRegistry]
 ```
 # API principles
-	•	Stateless JWT authentication
-	•	Standard REST endpoints
-	•	DTO validation using class-validator
-	•	Prisma for persistence
+	- 	Stateless JWT authentication
+	- 	Standard REST endpoints
+	- 	DTO validation using class-validator
+	- 	Prisma for persistence
