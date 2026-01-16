@@ -36,6 +36,13 @@ A user creates an **AREA**:
 - **Reaction**: an execution performed by a service
 - **AREA**: an automation linking one action to one reaction
 
+## Technologies Used
+	•	Backend: NestJS, Prisma, PostgreSQL
+	•	Frontend: Next.js (React)
+	•	Authentication: JWT, Google OAuth 2.0
+	•	Infrastructure: Docker, Docker Compose
+	•	Accessibility: WCAG-based improvements (Lighthouse 100)
+
 ## Where to start
 - Getting Started
 - Architecture Overview
