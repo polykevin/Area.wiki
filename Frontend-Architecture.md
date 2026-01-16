@@ -14,6 +14,6 @@ flowchart TD
   Lib --> API[Backend API]
 ```
 ## Auth handling
-	•	Login/Register store JWT in localStorage
-	•	apiFetch() automatically adds Authorization: Bearer <token>
-	•	Protected pages redirect to /login if unauthenticated
+- Login/Register store JWT in localStorage
+- apiFetch() automatically adds Authorization: Bearer <token>
+- Protected pages redirect to /login if unauthenticated
