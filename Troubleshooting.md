@@ -2,11 +2,9 @@
 
 ## Next.js start error: no production build
 Run:
-```bash
-npm run build
+```npm run build
 npm run start
 
-```bash
 
 Docker: port already allocated (5432)
 
