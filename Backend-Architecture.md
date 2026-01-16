@@ -18,7 +18,7 @@ flowchart TD
   App --> Integration[IntegrationModule]
   Integration --> Registry[ServiceRegistry]
 ```
-API principles
+# API principles
 	•	Stateless JWT authentication
 	•	Standard REST endpoints
 	•	DTO validation using class-validator
