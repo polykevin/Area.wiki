@@ -6,6 +6,8 @@ Run:
 npm run build
 npm run start
 
+```bash
+
 Docker: port already allocated (5432)
 
 Stop previous containers or change DB port mapping.
