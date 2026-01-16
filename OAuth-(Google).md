@@ -1,5 +1,3 @@
-
-```md
 # OAuth (Google)
 
 ## Web redirect flow
@@ -17,6 +15,7 @@ sequenceDiagram
   Google-->>API: /auth/google/callback?code=...
   API-->>Web: Redirect /services?token=JWT
   Web->>Web: Save token and navigate to /areas
+```
 
 Common issue: redirect_uri_mismatch
 
