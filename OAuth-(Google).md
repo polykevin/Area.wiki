@@ -20,12 +20,12 @@ sequenceDiagram
 Common issue: redirect_uri_mismatch
 
 The redirect URI must match EXACTLY between:
-	•	Google Cloud Console
-	•	Backend GOOGLE_CALLBACK_URL
-	•	The actual URL used in the OAuth flow
+- Google Cloud Console
+- Backend GOOGLE_CALLBACK_URL
+- The actual URL used in the OAuth flow
 
 Example:
-	•	`http://localhost:8080/auth/google/callback`
+- `http://localhost:8080/auth/google/callback`
 
 Frontend redirect handling
 
