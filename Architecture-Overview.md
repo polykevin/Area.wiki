@@ -4,7 +4,7 @@
 
 ## High-level architecture
 
-```mermaid
+```
 flowchart LR
   U[User] --> W[Web Client (Next.js)]
   W -->|REST| API[Backend API (NestJS)]
