@@ -36,7 +36,7 @@ sequenceDiagram
     Provider-->>Engine: Event triggered
     Engine->>DB: Fetch enabled AREAs
     Engine->>Provider: Execute reaction
-
+```
 Design goals
 	•	Modularity
 Services are implemented as plug-ins and dynamically registered.
