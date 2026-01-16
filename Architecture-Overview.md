@@ -7,15 +7,17 @@
 
 ```mermaid
 flowchart LR
-    U[User] --> W[Web Client (Next.js)]
-    W -->|REST API| API[Backend API (NestJS)]
-    API --> DB[(PostgreSQL)]
-    API --> SR[Service Registry]
-    SR --> INT[Integrations]
-    INT --> EXT[External APIs]
+  U["User"] --> W["Web Client (Next.js)"]
+  W -->|"REST API"| API["Backend API (NestJS)"]
 
-    API --> ENG[Automation Engine]
-    ENG --> DB
+  API --> DB[("PostgreSQL")]
+
+  API --> SR["Service Registry"]
+  SR --> INT["Integrations"]
+  INT --> EXT["External APIs"]
+
+  API --> ENG["Automation Engine"]
+  ENG --> DB
 
 AREA lifecycle (Action → Reaction)
 
