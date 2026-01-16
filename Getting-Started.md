@@ -7,6 +7,7 @@
 ## Run the full stack
 ```bash
 docker compose up --build
+```
 
 URLs
 	•	Backend: http://localhost:8080
