@@ -25,7 +25,7 @@ The redirect URI must match EXACTLY between:
 	•	The actual URL used in the OAuth flow
 
 Example:
-	•	http://localhost:8080/auth/google/callback
+	•	`http://localhost:8080/auth/google/callback`
 
 Frontend redirect handling
 
