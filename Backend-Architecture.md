@@ -1,6 +1,5 @@
 Architecture
 
-```md
 # Backend Architecture
 
 The backend is a NestJS application organized by modules.
