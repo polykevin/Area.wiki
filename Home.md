@@ -1,4 +1,21 @@
-```md
+```
+## Wiki Pages
+- [[Getting Started]]
+- [[Architecture Overview]]
+- [[Backend Architecture]]
+- [[Frontend Architecture]]
+- [[Auth and Security]]
+- [[OAuth (Google)]]
+- [[Services and Integrations]]
+- [[Automation Engine]]
+- [[Areas (Workflows)]]
+- [[API Reference]]
+- [[Database Schema]]
+- [[Accessibility (Web)]]
+- [[Troubleshooting]]
+- [[Roadmap]]
+
+
 # AREA Wiki
 
 AREA is an automation platform inspired by IFTTT/Zapier.
@@ -24,4 +41,4 @@ A user creates an **AREA**:
 - Architecture Overview
 - Auth and Security
 - Services and Integrations
-- Automation Engine
+- Automation Engine ```
