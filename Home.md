@@ -1,4 +1,3 @@
-```md
 ## Wiki Pages
 - [[Getting Started]]
 - [[Architecture Overview]]
