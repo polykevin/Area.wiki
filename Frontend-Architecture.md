@@ -1,5 +1,3 @@
-
-```md
 # Frontend Architecture (Next.js)
 
 ## Structure
