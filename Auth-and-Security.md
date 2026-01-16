@@ -1,6 +1,5 @@
 Security
 
-```md
 # Auth and Security
 
 ## Local auth (email/password)
@@ -16,7 +15,7 @@ sequenceDiagram
   Web->>API: POST /auth/register
   API->>DB: Create user (bcrypt)
   API-->>Web: access_token + user
-
+```
 JWT
 
 JWT is used as Bearer token on protected routes.
