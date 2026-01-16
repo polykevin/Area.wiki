@@ -13,7 +13,7 @@ flowchart TD
   DB -->|enabled AREAs| Engine
   Engine --> Reaction[Reaction execution]
   Reaction --> Provider[External API]
-
+```
 Matching logic
 
 An action definition provides match(payload, params) to determine whether the event matches a configured AREA.
