@@ -1,4 +1,3 @@
-```md
 # Automation Engine
 
 The engine is responsible for:
