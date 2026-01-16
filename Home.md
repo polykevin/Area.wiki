@@ -1,4 +1,4 @@
-```
+```md
 ## Wiki Pages
 - [[Getting Started]]
 - [[Architecture Overview]]
@@ -41,4 +41,4 @@ A user creates an **AREA**:
 - Architecture Overview
 - Auth and Security
 - Services and Integrations
-- Automation Engine ```
+- Automation Engine
