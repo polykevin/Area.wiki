@@ -1,10 +1,8 @@
 
-```md
 # Architecture Overview
 
 ## High-level architecture
 
-```
 flowchart LR
   U[User] --> W[Web Client (Next.js)]
   W -->|REST| API[Backend API (NestJS)]
@@ -12,7 +10,6 @@ flowchart LR
   API --> SR[Service Registry]
   SR --> INT[Integrations]
   INT --> EXT[External APIs]
-```
 Runtime: Action → Reaction
 
 sequenceDiagram
