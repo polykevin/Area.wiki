@@ -16,11 +16,11 @@ URLs
 ## Environment variables
 
 We do not commit .env files. Each developer must create local environment values:
-	•	web/.env.local for frontend variables
-	•	backend/.env (or docker environment variables) for backend secrets
+- web/.env.local for frontend variables
+- backend/.env (or docker environment variables) for backend secrets
 
-Typical dev workflow
-	1.	Start DB + backend
-	2.	Run migrations
-	3.	Run the web client
-	4.	Test login/register and catalog endpoints
+## Typical dev workflow
+- Start DB + backend
+- Run migrations
+- Run the web client
+- Test login/register and catalog endpoints
