@@ -1,0 +1,27 @@
+```md
+# AREA Wiki
+
+AREA is an automation platform inspired by IFTTT/Zapier.
+
+A user creates an **AREA**:
+- **Action**: a trigger event (e.g. "New email received")
+- **Reaction**: an automated consequence (e.g. "Send an email")
+
+## Project stack
+- **Web**: Next.js (App Router)
+- **Backend**: NestJS + Prisma
+- **Database**: PostgreSQL
+- **Infra**: Docker Compose
+
+## Key concepts
+- **Service**: an integration provider (Google, Discord, etc.)
+- **Action**: a trigger emitted by a service
+- **Reaction**: an execution performed by a service
+- **AREA**: an automation linking one action to one reaction
+
+## Where to start
+- Getting Started
+- Architecture Overview
+- Auth and Security
+- Services and Integrations
+- Automation Engine
