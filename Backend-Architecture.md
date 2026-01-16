@@ -18,7 +18,7 @@ flowchart TD
   App --> Prisma[PrismaModule]
   App --> Integration[IntegrationModule]
   Integration --> Registry[ServiceRegistry]
-
+```
 API principles
 	•	Stateless JWT authentication
 	•	Standard REST endpoints
