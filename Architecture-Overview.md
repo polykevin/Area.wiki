@@ -5,7 +5,7 @@
 
 ### System overview
 
-```
+```mermaid
 flowchart LR
     U[User] --> W[Web Client (Next.js)]
     W -->|REST API| API[Backend API (NestJS)]
@@ -37,6 +37,7 @@ sequenceDiagram
     Engine->>DB: Fetch enabled AREAs
     Engine->>Provider: Execute reaction
 ```
+
 Design goals
 	•	Modularity
 Services are implemented as plug-ins and dynamically registered.
