@@ -9,9 +9,9 @@
 docker compose up --build
 ```
 
-URLs
-	•	Backend: `http://localhost:8080`
-	•	Web client: `http://localhost:8081`
+## URLs
+- Backend: `http://localhost:8080`
+- Web client: `http://localhost:8081`
 
 ## Environment variables
 
