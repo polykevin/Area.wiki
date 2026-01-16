@@ -18,8 +18,12 @@ flowchart LR
 
   API --> ENG["Automation Engine"]
   ENG --> DB
+```
+
 
 AREA lifecycle (Action → Reaction)
+
+```mermaid
 
 sequenceDiagram
   participant User
@@ -38,7 +42,7 @@ sequenceDiagram
   Provider-->>Engine: Event triggered
   Engine->>DB: Fetch enabled AREAs
   Engine->>Provider: Execute reaction
-
+```
 Design goals
 	•	Modularity
 Services are implemented as plug-ins and dynamically registered.
