@@ -13,11 +13,10 @@ flowchart LR
   AP --> R[Reaction Service]
   R --> RT[Reaction Type]
   RT --> RP[Reaction Params]
-
+```
 Endpoints
 	•	GET /areas
 	•	POST /areas
 	•	GET /areas/:id
 	•	PUT /areas/:id
 	•	DELETE /areas/:id
-```
