@@ -10,10 +10,10 @@ docker compose up --build
 ```
 
 URLs
-	•	Backend: http://localhost:8080
-	•	Web client: http://localhost:8081
+	•	Backend: `http://localhost:8080`
+	•	Web client: `http://localhost:8081`
 
-Environment variables
+## Environment variables
 
 We do not commit .env files. Each developer must create local environment values:
 	•	web/.env.local for frontend variables
