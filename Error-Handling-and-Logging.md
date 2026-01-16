@@ -1,7 +1,4 @@
----
 
-
-```md
 # Error Handling and Logging
 
 ## Backend
