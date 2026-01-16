@@ -1,4 +1,3 @@
-```md
 # Areas (Workflows)
 
 An AREA is an automation configured by the user:
@@ -21,3 +20,4 @@ Endpoints
 	•	GET /areas/:id
 	•	PUT /areas/:id
 	•	DELETE /areas/:id
+```
