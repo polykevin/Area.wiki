@@ -5,7 +5,7 @@
 
 ### System overview
 
-```mermaid
+```
 flowchart LR
     U[User] --> W[Web Client (Next.js)]
     W -->|REST API| API[Backend API (NestJS)]
