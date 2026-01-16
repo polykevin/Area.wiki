@@ -22,23 +22,22 @@ flowchart LR
 AREA lifecycle (Action → Reaction)
 
 sequenceDiagram
-    participant User
-    participant Web as Web Client
-    participant API as Backend API
-    participant DB as PostgreSQL
-    participant Engine as Automation Engine
-    participant Provider as External Service
+  participant User
+  participant Web as Web Client
+  participant API as Backend API
+  participant DB as PostgreSQL
+  participant Engine as Automation Engine
+  participant Provider as External Service
 
-    User->>Web: Create AREA
-    Web->>API: POST /areas
-    API->>DB: Save AREA
-    API-->>Web: 201 Created
+  User->>Web: Create AREA
+  Web->>API: POST /areas
+  API->>DB: Save AREA
+  API-->>Web: 201 Created
 
-    Engine->>Provider: Poll / Webhook / Listen
-    Provider-->>Engine: Event triggered
-    Engine->>DB: Fetch enabled AREAs
-    Engine->>Provider: Execute reaction
-```
+  Engine->>Provider: Poll / Webhook / Listen
+  Provider-->>Engine: Event triggered
+  Engine->>DB: Fetch enabled AREAs
+  Engine->>Provider: Execute reaction
 
 Design goals
 	•	Modularity
