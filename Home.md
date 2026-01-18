@@ -3,7 +3,7 @@
 - [[Architecture Overview]]
 - [[Backend Architecture]]
 - [[Frontend Architecture]]
-- [[Mobile Architecture]]
+- [[Mobile client]]
 - [[Auth and Security]]
 - [[OAuth (Google)]]
 - [[Services and Integrations]]
